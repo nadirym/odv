@@ -15,8 +15,9 @@ phone.
 
 When you sign a part of an order form or add a picture to it, ODView writes into that file
 your name, the time, your user name on the computer, the computer's name and model (on a
-phone its model) and its operating system. Whoever has the file can read them. No PDF has
-them.
+phone its model) and its operating system. Whoever has the file can read them. No PDF names
+the computer or the phone. The sheet you export from a quick tool has your name and the time at
+its foot.
 
 The name you sign with, the key to the company data, your settings, and where the forms you
 opened and the folder you chose for the list of forms lie are kept in the app's settings on
