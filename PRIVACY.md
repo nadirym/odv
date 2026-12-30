@@ -16,6 +16,11 @@ internet itself: it asks the phone's app store whether a newer ODView is there, 
 learns from that what it knows of every app it installs, such as the version and the kind of
 phone.
 
+If you switch on "MEGA status" in About, ODView on a computer asks MEGA's own program there how
+far the folder you chose is synced, and writes a small file into that folder: the computer's
+name and model, the time, and the names and revision numbers of the order forms in it. Everyone
+who shares the folder can read it. Switching it off removes the file.
+
 When you sign a part of an order form or add a picture to it, ODView writes into that file
 your name and ID number, the time, your user name on the computer, the computer's name and model (on a
 phone its model) and its operating system. Whoever has the file can read them. No PDF names
